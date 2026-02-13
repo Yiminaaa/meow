@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>情人节祝福</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            background-image: url('SNAKE.JPEG');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-start;
+        }
+        .painting-frame {
+            width: 300px;
+            padding: 20px;
+            background-color: black;
+            color: white;
+            font-size: 18px;
+            line-height: 1.5;
+            margin-right: 20px;
+        }
+        .custom-button {
+            display: block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            color: white;
+            background-color: black;
+            border: 1px solid white;
+            cursor: pointer;
+        }
+        .custom-popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            padding: 20px;
+            background-color: black;
+            color: #097c35;
+            font-size: 24px;
+            text-align: center;
+            border: 2px solid #097c35;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="painting-frame">
+        亲爱的栓栓，情人节快乐也祝你瓦罗兰特快乐
+        <button class="custom-button" onclick="document.querySelector('.custom-popup').style.display='block'">我也爱你</button>
+    </div>
+    <div class="custom-popup">么么么么么</div>
+</body>
+</html>
